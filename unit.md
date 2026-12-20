@@ -27,10 +27,9 @@ The downside of this strategy is that it forces most of the squad to play certai
 
 #### Main Points
 {: .no_toc}
-UNIT compresses almost all mechanics into the two heal roles, covered by a <img class="inline scourge"> [Scourge] and <img class="inline chrono"> [Chronomancer]. Both of these classes bring strong utility that is used to manage many of Cerus's attacks:
-
+- Almost all mechanics are compressed into the two heal roles, covered by a <img class="inline scourge"> [Scourge] and <img class="inline chrono"> [Chronomancer]. Both of these classes bring strong utility that is used to manage many of Cerus's attacks.
 - [Rage] is avoided by transporting the squad out of range using <img class="inline sand-swell"> [Sand Swell] and <img class="inline portal"> [Portal Entre].
-- [Malice] is mitigated by dropping the adds on the edge of the arena using portals, then either killing them, immobilizing them using <img class="inline necro_three_dagger"> [Dark Pact], or phasing before they become an issue.
+- [Malice] is mitigated by dropping the adds on the edge of the arena using portals, then cleaving them down using <img class='inline virtuoso'> [Virtuosos].
 - [Regret] is killed during the first split phase so that it becomes trivial.
 - [Gluttony] is killed during the second split phase, and projectile reflection is provided by <img class="inline cpc"> [Corrosive Poison Cloud] and <img class="inline feedback"> [Feedback].
 - [Envy] is managed using some positioning tricks that take advantage of portals.
