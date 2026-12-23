@@ -73,12 +73,17 @@ This is Flower's signature move, used to manage [Despair] puddles in the [third 
 
 <img class=center width='90%' src='./images/flower/flower-dodge.webp'>
 
-{: .warning}
-Players should take the <img class='inline portal'> / <img class='inline sand-swell'> portal back only after seeing an *Evade* trigger for the initial damage: if taken too early the puddle will drop on the boss instead of at the portal exit.
-
 This sequence allows groups to have more melee uptime, improving multiple classes' viability. Furthermore, timing is more lenient compared to [UNIT], since players do not have to care about whether the puddle drops at the beginning or end of their dodge.
 
-Players should take care to spread out as much as possible around the portal exit: this makes it easier to see the fill level of the [Despair] AoEs, and less likely for someone to die outright as a result of a failed dodge.
+#### Tips For Correct Dodges
+{: .no_toc}
+- You can spread far enough that the edge of your AoE touches the edge of the portal.
+- Dodge once the puddle is ~85% full.
+- AoEs do not necessarily need to be spread out evenly; focus more on your dodge timing than on your positioning.
+- If you cannot see the progress of your own AoE, you can look at someone else's since they fill at the same rate.
+
+{: .warning}
+Only take the <img class='inline portal'> / <img class='inline sand-swell'> portal back after seeing an *Evade* trigger for the initial damage: if taken too early the puddle will drop on the boss instead of at the portal exit.
 
 ---
 
