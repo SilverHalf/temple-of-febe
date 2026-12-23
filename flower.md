@@ -36,7 +36,9 @@ This strategy was designed after [Unit]'s initial popularity, with the intention
 ## Composition
 The constants present in every group are:
 - A heal <img class="inline chrono"> [Chronomancer] running <img class="inline mimic"> [Mimic], <img class="inline portal"> [Portal Entre] and <img class="inline blink"> [Blink](https://wiki.guildwars2.com/wiki/Blink).
-- A heal or celestial <img class="inline scourge"> [Scourge] running <img class="inline cpc"> [Corrosive Poison Cloud] and <img class="inline sand-swell"> [Sand Swell].
+- A heal or celestial <img class="inline scourge"> [Scourge] running <img class="inline cpc"> [Corrosive Poison Cloud], <img class='inline epidemic'> [Epidemic] and <img class="inline sand-swell"> [Sand Swell].
+
+Replacing these roles with alternatives is difficult, and should only be done by experienced players who know what they're doing. For example, <img class='inline' src='https://wiki.guildwars2.com/images/f/f4/Troubadour_icon_small.png'> [Troubadour](https://wiki.guildwars2.com/wiki/Troubadour), while viable as a replacement for <img class="inline chrono"> [Chronomancer], loses access to <img class='inline cs'> [Continuum Split] and has tighter portal timings due to missing <img class=inline src='https://wiki.guildwars2.com/images/thumb/3/38/Time_Marches_On.png/38px-Time_Marches_On.png'> [Time Marches On](https://wiki.guildwars2.com/wiki/Time_Marches_On)
 
 While any boonDPS is fine in theory, it's important that the combination of healer and boonDPS be capable of providing high <img class='inline protection'> [Protection] uptime, especially in the final phase. Furthermore, rapid application of boons is a huge advantage, since it's common for them to get stripped at various points in the encounter.
 
@@ -89,6 +91,15 @@ Only take the <img class='inline portal'> / <img class='inline sand-swell'> port
 
 ### Malice Management
 
+Management of [Malice] adds takes advantage of two mechanics:
+1. Malices placed in [certain parts](./mechanics.html#extra-information-3) of the arena will take more time to reach the boss due to a pathfinding quirk.
+2. Malices will lose <img class='inline resistance'> [Resistance] shortly before reaching Cerus.
+
+Since Flower does not have access to the same amount of ranged cleave that [Unit] employs, groups will usually try to <img class='inline immobile'> [Immobilize], <img class='inline cripple'> [Cripple] or <img class='inline chill'> [Chill] the adds once they are in range. Healers will usually be responsible for this:
+
+- <img class='inline scourge'> [Scourge] can use <img class='inline necro_three_dagger'> [Dark Pact] to <img class='inline immobile'> [Immobilize] a single add, combining it with <img class='inline epidemic'> [Epidemic] to manage multiple.
+- <img class='inline chrono'> [Chronomancer] has access to ranged <img class='inline cripple'> [Cripple] on a short cooldown with <img class='inline journey'> [Journey]. <img class='inline lancer'> [Phantasmal Lancer], while being an additional source of <img class='inline cripple'> [Cripple], also <img class='inline immobile'> [Immobilizes] targets that are already crippled, with <img class='inline' src='https://wiki.guildwars2.com/images/d/d7/Clarity.png'> [Clarity](https://wiki.guildwars2.com/wiki/Clarity) resulting in an additional strike.
+
 ---
 
 ### Marker Packs
@@ -130,12 +141,15 @@ Only take the <img class='inline portal'> / <img class='inline sand-swell'> port
 
 <!-- buffs/debuffs -->
 [Immobilize]: https://wiki.guildwars2.com/wiki/Immobile
+[Immobilizes]: https://wiki.guildwars2.com/wiki/Immobile
 [Immobilizing]: https://wiki.guildwars2.com/wiki/Immobile
 [Cripple]: https://wiki.guildwars2.com/wiki/Crippled
+[Chill]: https://wiki.guildwars2.com/wiki/Chilled
 [Barrier]: https://wiki.guildwars2.com/wiki/Barrier
 [Swiftness]: https://wiki.guildwars2.com/wiki/Swiftness
 [Superspeed]: https://wiki.guildwars2.com/wiki/Superspeed
 [Protection]: https://wiki.guildwars2.com/wiki/Protection
+[Resistance]: https://wiki.guildwars2.com/wiki/Resistance
 
 <!-- Classes/Specializations -->
 [Chronomancers]: #builds-and-povs
@@ -162,6 +176,8 @@ Only take the <img class='inline portal'> / <img class='inline sand-swell'> port
 [Phantasmal Lancer]: https://wiki.guildwars2.com/wiki/Phantasmal_Lancer
 [Epidemic]: https://wiki.guildwars2.com/wiki/Epidemic
 [Dark Pact]: https://wiki.guildwars2.com/wiki/Dark_Pact
+[Mimic]: https://wiki.guildwars2.com/wiki/Mimic
+[Journey]: https://wiki.guildwars2.com/wiki/Journey
 
 <!-- Other -->
 [Relic of Sorrow]: https://wiki.guildwars2.com/wiki/Relic_of_Sorrow
