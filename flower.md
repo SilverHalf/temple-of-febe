@@ -49,10 +49,10 @@ Similarly, while any DPS can be played on the encounter, builds that can survive
 This is a non-exhaustive list of playable builds with this strategy. If anything is outdated, you can find up-to-date information on <img class='inline vl-icon'> [Void Lounge](https://discord.com/invite/voidlounge).
 
 |Build|Role|PoV|Last updated|
-|<img class='inline chrono'> [Chronomancer](https://gw2skills.net/editor/?PigEQiWmB7iFyAZj4RPp2SA-DSRYNREMGF/lSLpQ1FQ6BVIRguvGCSo83S7bWQFA-e) | Heal & Portals | [PoV](https://www.youtube.com/watch?v=pCD9tqKod_I), [10% PoV](https://youtu.be/CXc8ou853fM?si=SXVfbr5KCnP-B-N-&t=439) | May 2026 |
-|<img class='inline scourge'> [Scourge](https://gw2skills.net/editor/?PSwEYCNsMDWEbj9xGxk9y71D-DSJYjR9fZUdVleq67BhgEK/t0+mFA-e) | Heal & Portals | [PoV](https://youtu.be/OPtZoWHRHLo), [10% PoV](https://youtu.be/OPtZoWHRHLo?si=0XhJl0u-w66Fmnwg&t=446) | May 2026 |
-|<img class='inline herald'> [Herald](http://gw2skills.net/editor/?PmwEk8EtMFChZRRsLSihRQMRCkVQCc0lsaWA-DSJYmR3/pEnINSFQlChclUK8YQQEZBv+Hxe4AYNy4BDUB-e) | Condition Quickness | [PoV](https://www.youtube.com/watch?v=V_HrtnfNlDk) | May 2026 |
-|<img class='inline virtuoso'> [Virtuoso](http://gw2skills.net/editor/?PiwAgy3lVwQYKsEmLW6WdxdA-DyQY/o9oLrEaJzxoQaFvA89CIIBx2/tQ/DGUB-e) | Condition Quickness | [PoV](https://youtu.be/9h9HIxJyYnM?si=kp9Offkl9fqZ-IV7) | May 2026 |
+|<img class='inline chrono'> [Chronomancer](https://gw2skills.net/editor/?PigEQiWmB7iFy0Yj4RPp2SA-DSRYNREMGF/lSLpQ1FQ6BVIRguvGCSo83S7bWQFA-e) | Heal & Portals | [PoV](https://youtu.be/8GISB1q9B1c) | December 2025 |
+|<img class='inline scourge'> [Scourge](https://gw2skills.net/editor/?PSwEYCNsMDWELk9xGxk9y71D-DSJYjR9fZUdVleq67thgEK/t0+mFA-e) | Heal & Portals | [PoV](https://youtu.be/Rdk-okJqCDQ) | December 2025 |
+|<img class='inline scrapper'> [Scrapper](https://gw2skills.net/editor/?PeQAIlJw0YbMOWKO2LvtWA-DSRYBRBH3cQjlRtJQFFgtfLCSYsBeL6vsBVA-e) | Power Quickness | [PoV](https://youtu.be/nQIYDq7U8lI) | December 2025 |
+|<img class='inline harbinger'> [Harbinger](https://gw2skills.net/editor/?PSABo+tjlhyyYgsLWLWqX1xPA-DSRYkhOYGH+nScigcVUdIECRCowjBBJI+rRGnVgKA-e) | Condition Quickness | [PoV](https://www.youtube.com/watch?v=3-gTy3U8Z6o) | December 2025 |
 
 <img class=divider>
 
