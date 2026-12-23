@@ -23,13 +23,13 @@ This strategy was designed after [Unit]'s initial popularity, with the intention
 
 #### Main Points
 {: .no_toc}
-- Almost all mechanics are compressed into the two heal roles, covered by a <img class="inline scourge"> [Scourge] and <img class="inline chrono"> [Chronomancer]. Both of these classes bring strong utility that is used to manage many of Cerus's attacks.
+- Almost all mechanics are compressed into the two heal roles, covered by a <img class="inline scourge"> [Scourge] and <img class="inline chrono"> [Chronomancer].
 - [Rage] is avoided by transporting the squad out of range using <img class="inline sand-swell"> [Sand Swell] or <img class="inline portal"> [Portal Entre].
 - [Malice] is mitigated by dropping the adds on the edge of the arena using portals, then <img class='inline immobile'> [Immobilizing] and killing them once they get close.
 - [Regret] is killed during the first split phase so that it becomes trivial.
-- [Gluttony] is killed during the second split phase, and some projectile negation is provided with <img class="inline cpc"> [Corrosive Poison Cloud].
+- [Gluttony] is killed during the second split phase, and projectile negation is provided with <img class="inline cpc"> [Corrosive Poison Cloud] and <img class='inline sorrow'> [Relic of Sorrow].
 - [Envy] is managed using a combination of jumps and some positioning.
-- [Despair], especially in its empowered state, is managed using [flower dodges].
+- [Despair], especially in its empowered state, is managed using [flower dodges](#flower-dodges).
 
 <img class=divider>
 
@@ -53,6 +53,56 @@ This is a non-exhaustive list of playable builds with this strategy. If anything
 |<img class='inline scourge'> [Scourge](https://gw2skills.net/editor/?PSwEYCNsMDWELk9xGxk9y71D-DSJYjR9fZUdVleq67thgEK/t0+mFA-e) | Heal & Portals | [PoV](https://youtu.be/Rdk-okJqCDQ) | December 2025 |
 |<img class='inline scrapper'> [Scrapper](https://gw2skills.net/editor/?PeQAIlJw0YbMOWKO2LvtWA-DSRYBRBH3cQjlRtJQFFgtfLCSYsBeL6vsBVA-e) | Power Quickness | [PoV](https://youtu.be/nQIYDq7U8lI) | December 2025 |
 |<img class='inline harbinger'> [Harbinger](https://gw2skills.net/editor/?PSABo+tjlhyyYgsLWLWqX1xPA-DSRYkhOYGH+nScigcVUdIECRCowjBBJI+rRGnVgKA-e) | Condition Quickness | [PoV](https://www.youtube.com/watch?v=3-gTy3U8Z6o) | December 2025 |
+
+<img class=divider>
+
+## General Strategy
+
+The Temple of Febe in general is a very scripted encounter. Mechanics will always occur at the same intervals from the beginning of each phase, so that experienced groups will know in advance all actions the boss and its [Embodiments] will undertake.
+
+As a result, **the strategy consist of a series of scripted sequences and actions** that groups can take to reliably manage all incoming mechanics. Progression on this encounter involves learning these sequences with reliability and precision, while maintaining enough DPS uptime to beat the timer.
+
+---
+
+### Flower Dodges
+
+This is Flower's signature move, used to manage [Despair] puddles in the [third phase](#third-phase). It involves:
+1. Taking a <img class='inline portal'> / <img class='inline sand-swell'> portal when the indicators for [Despair] appear.
+2. Spreading with the mechanic in a circle around the portal exit.
+3. Dodging the AoEs inwards and taking the portal back before the pools pulse their first tick of damage.
+
+<img class=center width='90%' src='./images/flower/flower-dodge.webp'>
+
+{: .warning}
+Players should take the <img class='inline portal'> / <img class='inline sand-swell'> portal back only after seeing an *Evade* trigger for the initial damage: if taken too early the puddle will drop on the boss instead of at the portal exit.
+
+This sequence allows groups to have more melee uptime, improving multiple classes' viability. Furthermore, timing is more lenient compared to [UNIT], since players do not have to care about whether the puddle drops at the beginning or end of their dodge.
+
+Players should take care to spread out as much as possible around the portal exit: this makes it easier to see the fill level of the [Despair] AoEs, and less likely for someone to die outright as a result of a failed dodge.
+
+---
+
+### Malice Management
+
+---
+
+### Marker Packs
+
+<img class=divider>
+
+## Walkthrough
+
+### First Phase
+
+### First Split Phase
+
+### Second Phase
+
+### Second Split Phase
+
+### Third Phase
+
+### Final Phase
 
 <img class=divider>
 
@@ -109,3 +159,4 @@ This is a non-exhaustive list of playable builds with this strategy. If anything
 [Dark Pact]: https://wiki.guildwars2.com/wiki/Dark_Pact
 
 <!-- Other -->
+[Relic of Sorrow]: https://wiki.guildwars2.com/wiki/Relic_of_Sorrow
