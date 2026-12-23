@@ -73,10 +73,10 @@ Most groups will run with 4-6 virtuosos, since their cleave is required to kill 
 This is a non-exhaustive list of playable builds with this strategy. If anything is outdated, you can find up-to-date information on <img class='inline vl-icon'> [Void Lounge](https://discord.com/invite/voidlounge).
 
 |Build|Role|PoV|Last updated|
-|<img class='inline chrono'> [Chronomancer](https://gw2skills.net/editor/?PigEQiWmB7iFyAZj4RPp2SA-DSRYNREMGF/lSLpQ1FQ6BVIRguvGCSo83S7bWQFA-e) | Heal & Portals | [PoV](https://www.youtube.com/watch?v=pCD9tqKod_I), [10% PoV](https://youtu.be/CXc8ou853fM?si=SXVfbr5KCnP-B-N-&t=439) | May 2026 |
-|<img class='inline scourge'> [Scourge](https://gw2skills.net/editor/?PSwEYCNsMDWEbj9xGxk9y71D-DSJYjR9fZUdVleq67BhgEK/t0+mFA-e) | Heal & Portals | [PoV](https://youtu.be/OPtZoWHRHLo), [10% PoV](https://youtu.be/OPtZoWHRHLo?si=0XhJl0u-w66Fmnwg&t=446) | May 2026 |
+|<img class='inline chrono'> [Chronomancer](https://gw2skills.net/editor/?PigEQiWmB7iFyAZj4RPp2SA-DSRYNREMGF/lSLpQ1FQ6BVIRguvGCSo83S7bWQFA-e) | Heal & Portals | [PoV](https://www.youtube.com/watch?v=pCD9tqKod_I), [10% PoV](https://youtu.be/CXc8ou853fM?t=439) | May 2026 |
+|<img class='inline scourge'> [Scourge](https://gw2skills.net/editor/?PSwEYCNsMDWEbj9xGxk9y71D-DSJYjR9fZUdVleq67BhgEK/t0+mFA-e) | Heal & Portals | [PoV](https://youtu.be/OPtZoWHRHLo), [10% PoV](https://youtu.be/OPtZoWHRHLo?t=446) | May 2026 |
 |<img class='inline herald'> [Herald](http://gw2skills.net/editor/?PmwEk8EtMFChZRRsLSihRQMRCkVQCc0lsaWA-DSJYmR3/pEnINSFQlChclUK8YQQEZBv+Hxe4AYNy4BDUB-e) | Condition Quickness | [PoV](https://www.youtube.com/watch?v=V_HrtnfNlDk) | May 2026 |
-|<img class='inline virtuoso'> [Virtuoso](http://gw2skills.net/editor/?PiwAgy3lVwQYKsEmLW6WdxdA-DyQY/o9oLrEaJzxoQaFvA89CIIBx2/tQ/DGUB-e) | Condition Quickness | [PoV](https://youtu.be/9h9HIxJyYnM?si=kp9Offkl9fqZ-IV7) | May 2026 |
+|<img class='inline virtuoso'> [Virtuoso](http://gw2skills.net/editor/?PiwAgy3lVwQYKsEmLW6WdxdA-DyQY/o9oLrEaJzxoQaFvA89CIIBx2/tQ/DGUB-e) | Condition Quickness | [PoV](https://youtu.be/9h9HIxJyYnM) | May 2026 |
 
 <img class=divider>
 
@@ -116,7 +116,7 @@ Mechanics are relatively simple and forgiving. Use this time to do as much damag
 4. Stack up and sidestep [Envy] to the left once its indicator appears.
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/pCD9tqKod_I?si=70gGOl70VUTgL6iX&start=11&end=40&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/pCD9tqKod_I?start=11&end=40&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -140,7 +140,7 @@ Mechanics are relatively simple and forgiving. Use this time to do as much damag
 4. When spreading, the <img class="inline scourge"> [Scourge] should weapon swap to dagger and use <img class="inline necro_three_dagger"> [Dark Pact] to <img class="inline immobile"> [Immobilize] the Malice add coming from the north of the arena. The <img class="inline chrono"> [Chronomancer] can also use <img class='inline mind-the-gap'> [Mind the Gap] into <img class='inline lancer'> [Phantasmal Lancer] to <img class='inline immobile'> [Immobilize] and <img class='inline journey'> [Journey] to <img class='inline cripple'> [Cripple] the add.
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/pCD9tqKod_I?si=70gGOl70VUTgL6iX&start=40&end=73&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/pCD9tqKod_I?start=40&end=73&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 ---
@@ -159,7 +159,7 @@ Mechanics are relatively simple and forgiving. Use this time to do as much damag
 4. If squad DPS is low or you're playing LCM, you may have to play a second [Envy]. Just sidestep it to the left.
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/6D6xMNLI84I?si=VCh6w5hiCAFD_cwh&start=69&end=86&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/6D6xMNLI84I?start=69&end=86&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -182,15 +182,15 @@ Cerus will separate into his six [Embodiments], which will start doing attacks. 
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?si=ytuj9FtN2UTVK0Zw&start=99&end=124&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?start=99&end=124&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline herald"> Herald POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?si=DkrrZ457SCPF-Rf5&start=97&end=124&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?start=97&end=124&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?si=96CSuM_yvkiQjOEv&start=103&end=127&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?start=103&end=127&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 <img class=divider>
@@ -222,7 +222,7 @@ Two Aspects, [Envy] and [Rage], will be <img class="inline empowered_add"> [Empo
 
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OPtZoWHRHLo?si=90jehxUyd7ZMwna1&start=103&end=136&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OPtZoWHRHLo?start=103&end=136&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -248,7 +248,7 @@ Two Aspects, [Envy] and [Rage], will be <img class="inline empowered_add"> [Empo
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/pCD9tqKod_I?si=70gGOl70VUTgL6iX&start=142&end=180&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/pCD9tqKod_I?start=142&end=180&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -276,7 +276,7 @@ Two Aspects, [Envy] and [Rage], will be <img class="inline empowered_add"> [Empo
 
 <details>
   <summary><img class="inline virtuoso"> Virtuoso POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?si=YroyfB-PRhH9Z4Tv&start=205&end=240&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?start=205&end=240&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details> 
 
 #### Extra Information
@@ -300,7 +300,7 @@ Two Aspects, [Envy] and [Rage], will be <img class="inline empowered_add"> [Empo
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?si=ytuj9FtN2UTVK0Zw&start=222&end=245&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?start=222&end=245&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details> 
 
 ---
@@ -320,7 +320,7 @@ Two Aspects, [Envy] and [Rage], will be <img class="inline empowered_add"> [Empo
 
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?si=96CSuM_yvkiQjOEv&start=251&end=280&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?start=251&end=280&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -372,7 +372,7 @@ Four adds, [Despair], [Envy], [Malice] and [Rage], will be <img class="inline em
 
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OPtZoWHRHLo?si=pZQ3VWykbt9AmI1b&start=240&end=260&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OPtZoWHRHLo?start=240&end=260&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -398,7 +398,7 @@ Four adds, [Despair], [Envy], [Malice] and [Rage], will be <img class="inline em
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?si=ytuj9FtN2UTVK0Zw&start=319&end=353&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?start=319&end=353&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 ---
@@ -423,19 +423,19 @@ Four adds, [Despair], [Envy], [Malice] and [Rage], will be <img class="inline em
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?si=ytuj9FtN2UTVK0Zw&start=353&end=395&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?sstart=353&end=395&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OPtZoWHRHLo?si=pZQ3VWykbt9AmI1b&start=291&end=334&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OPtZoWHRHLo?start=291&end=334&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline herald"> Herald POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?si=DkrrZ457SCPF-Rf5&start=326&end=369&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?start=326&end=369&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline virtuoso"> Virtuoso POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?si=YroyfB-PRhH9Z4Tv&start=365&end=409&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?start=365&end=409&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -470,11 +470,11 @@ Four adds, [Despair], [Envy], [Malice] and [Rage], will be <img class="inline em
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?si=ytuj9FtN2UTVK0Zw&start=395&end=425&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?start=395&end=425&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?si=96CSuM_yvkiQjOEv&start=400&end=430&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?start=400&end=430&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -505,19 +505,19 @@ Four adds, [Despair], [Envy], [Malice] and [Rage], will be <img class="inline em
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?si=ytuj9FtN2UTVK0Zw&start=422&end=475&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?start=422&end=475&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?si=96CSuM_yvkiQjOEv&start=426&end=479&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?start=426&end=479&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline herald"> Herald POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?si=DkrrZ457SCPF-Rf5&start=395&end=448&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?start=395&end=448&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline virtuoso"> Virtuoso POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?si=YroyfB-PRhH9Z4Tv&start=435&end=488&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?start=435&end=488&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -563,11 +563,11 @@ The rest of this section analyzes the final sequences of the third phase with an
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?si=ytuj9FtN2UTVK0Zw&start=469&end=504&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?start=469&end=504&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?si=96CSuM_yvkiQjOEv&start=474&end=509&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?start=474&end=509&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
@@ -603,7 +603,7 @@ If the Embodiment of <img class="inline empowered_add"> [Rage] spawns, remember 
 </details>
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/c6C1ttm5shI?si=eRmgZnFVgPIsh3PC&start=443&end=457&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/c6C1ttm5shI?start=443&end=457&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   <b>Note</b>: in this PoV, the squad dps was not enough to phase during the Rage mechanic, so damage was held in order to phase at the beginning of the following sequence. However, its a good showcase of the CS portal.
 </details>
 
@@ -706,19 +706,19 @@ The most difficult part of the fight. Ever-increasing damage accompanied by rele
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?si=ytuj9FtN2UTVK0Zw&start=529&end=559&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?start=529&end=559&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?si=96CSuM_yvkiQjOEv&start=534&end=564&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?start=534&end=564&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline herald"> Herald POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?si=DkrrZ457SCPF-Rf5&start=482&end=512&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?start=482&end=512&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline virtuoso"> Virtuoso POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?si=YroyfB-PRhH9Z4Tv&start=542&end=572&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?start=542&end=572&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Alternative: North-East Portal
@@ -731,7 +731,7 @@ In this situation, the <img class='inline chrono'> [Chronomancer] should prepare
 
 <details>
   <summary><img class="inline scourge"> NE Portal POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/nt8ziWTG6TE?si=LTkOmjl7v6DcAzFx&start=420&end=445&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/nt8ziWTG6TE?start=420&end=445&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 ---
@@ -762,19 +762,19 @@ In this situation, the <img class='inline chrono'> [Chronomancer] should prepare
 
 <details>
   <summary><img class="inline chrono"> Chronomancer POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?si=ytuj9FtN2UTVK0Zw&start=559&end=589&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/OA3tzmAsea0?start=559&end=589&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline scourge"> Scourge POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?si=96CSuM_yvkiQjOEv&start=563&end=593&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/PxAi-bWHTsg?start=563&end=593&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline herald"> Herald POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?si=DkrrZ457SCPF-Rf5&start=512&end=542&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/1NhFc7-NlkE?start=512&end=542&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 <details>
   <summary><img class="inline virtuoso"> Virtuoso POV</summary>
-  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?si=YroyfB-PRhH9Z4Tv&start=572&end=602&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="youtube-video" src="https://www.youtube.com/embed/71JEURWXLko?start=572&end=602&mute=1 " frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </details>
 
 #### Extra Information
