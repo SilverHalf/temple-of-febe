@@ -73,7 +73,7 @@ This is Flower's signature move, used to manage [Despair] puddles in the [third 
 2. Spreading with the mechanic in a circle around the portal exit.
 3. Dodging the AoEs inwards and taking the portal back before the pools pulse their first tick of damage.
 
-<img class=center width='90%' src='./images/flower/flower-dodge.webp'>
+<img class=center width='90%' src='./flower-dodge.webp'>
 
 This sequence allows groups to have more melee uptime, improving multiple classes' viability. Furthermore, timing is more lenient compared to [UNIT], since players do not have to care about whether the puddle drops at the beginning or end of their dodge.
 
@@ -104,6 +104,36 @@ Since Flower does not have access to the same amount of ranged cleave that [Unit
 
 ### Marker Packs
 
+Markers are extremely widespread in Temple of Febe runs, as the strategy requires precise positioning in several moments. Here you will find the default marker pack used by most commanders.
+
+<img class="center" width="60%" src="./flower-markers.webp" />
+
+- <img class='inline arrow'> - Stacking position at the beginning of P2.
+- <img class='inline circle'> - <img class='inline portal'> portal position for the first flower sequence in P3.
+- <img class='inline heart'> - stacking position for some P2 and P3 sequences, <img class='inline portal'> / <img class='inline sand-swell'> portal position for P4.
+- <img class='inline square'> - <img class='inline portal'> portal position for P1 [Malices].
+- <img class='inline star'> - <img class='inline sand-swell'> portal position for the 40% flower sequence.
+- <img class='inline swirl'> - safe spot for [Rage].
+- <img class='inline triangle'> - <img class='inline sand-swell'> portal position for the second flower sequence in P3.
+- <img class='inline xmarks'> - <img class='inline portal'> portal position for the second flower sequence in P3.
+
+#### [BlishHUD](https://blishhud.com/) Installation
+Have [Commander Markers](https://blishhud.com/modules/?module=Manlaan.CommanderMarkers) installed and paste in the following code.
+
+<Details>
+<Summary>Show Code</Summary>
+<div markdown=block>
+
+```
+eyJlbmFibGVkIjp0cnVlLCJuYW1lIjoiUHVnIFN0cmF0IiwiZGVzY3JpcHRpb24iOiJkZXNjcmlwdGlvbiIsIm1hcElkIjoxNTIwLCJ0cmlnZ2VyIjp7IngiOjAuMCwieSI6MC4wLCJ6IjowLjB9LCJtYXJrZXJzIjpbeyJpIjoxLCJkIjoibWFya2VyIG5hbWUiLCJ4IjotNC44MjQ2NjEsInkiOi0xMDcuNzc0NzEyLCJ6IjoxNzguNjcxNH0seyJpIjozLCJkIjpudWxsLCJ4Ijo2LjQ3MDMyMiwieSI6LTEwMC40MTkxMjEsInoiOjE3OC42NzE2fSx7ImkiOjYsImQiOm51bGwsIngiOi05LjQ2MTc1MSwieSI6LTExMS44Njg0LCJ6IjoxNzguNjcxNDQ4fSx7ImkiOjUsImQiOm51bGwsIngiOi04Ljk4NjU3OSwieSI6LTEzMi42Njk3ODUsInoiOjE3OC42NzE0NDh9LHsiaSI6MiwiZCI6bnVsbCwieCI6MjcuNjA4MjI2OCwieSI6LTE0OC4wNzI4NzYsInoiOjE3OC42Njk4fSx7ImkiOjcsImQiOm51bGwsIngiOjM0LjU3NjY3NTQsInkiOi0xMDMuNDM1ODA2LCJ6IjoxNzguNjcxNjE2fSx7ImkiOjQsImQiOm51bGwsIngiOjI4LjEwNjk5LCJ5IjotOTQuMjAxODcsInoiOjE3OC42NzE2MTZ9LHsiaSI6OCwiZCI6bnVsbCwieCI6NC40MTk4OTEzNiwieSI6LTU1LjkxNDcwNzIsInoiOjE3OC42NzE2fV19
+```
+
+</div>
+</Details>
+
+#### [Nexus](https://raidcore.gg/gw2/nexus) Installation
+Have [TaimiHUD](https://taimihud.com/) installed. You can download a marker pack [here](./tof_flower.markers). Place it in the `.../Guild Wars 2/addons/Taimi/markers` folder to load it in-game.
+
 <img class=divider>
 
 ## Walkthrough
@@ -122,13 +152,14 @@ Since Flower does not have access to the same amount of ranged cleave that [Unit
 
 <img class=divider>
 
-[Return to Home](index.html){: .btn } [Mechanical Reference](mechanics.html){: .btn } [Return to Top](#unit-strat){: .btn .fixed}
+[Return to Home](index.html){: .btn } [Mechanical Reference](mechanics.html){: .btn } [Return to Top](#flower-strat){: .btn .fixed}
 {: .center}
 
 <!-- Guide Links -->
 [Unit]: ./unit.html
 [Rage]: mechanics.html#rage---cry-of-rage
 [Malice]: ./mechanics.html#malice---malicious-intent
+[Malices]: ./mechanics.html#malice---malicious-intent
 [Despair]: ./mechanics.html#despair---wail-of-despair
 [Regret]: ./mechanics.html#regret---crushing-regret
 [Gluttony]: ./mechanics.html#gluttony---insatiable-hunger

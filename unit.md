@@ -44,7 +44,7 @@ All markers referenced in this guide can be set up with the [Commander Markers](
 <Details>
 <Summary>Click to view markers</Summary>
 <div markdown=block>
-<img class="center" width="60%" src="../images/mechanics/background.webp" />
+<img class="center" width="60%" src="./images/unit/unit-markers.webp" />
 Paste the following code into Commander Markers to use this marker pack:
 
 ```
