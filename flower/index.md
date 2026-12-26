@@ -42,13 +42,13 @@ Replacing these roles with alternatives is difficult, and should only be done by
 
 While any boonDPS is fine in theory, it's important that the combination of healer and boonDPS be capable of providing high <img class='inline protection'> [Protection] uptime, especially in the final phase. Furthermore, rapid application of boons is a huge advantage, since it's common for them to get stripped at various points in the encounter.
 
-Similarly, while any DPS can be played on the encounter, builds that can survive more damage will make it easier to stay alive, reducing the pressure on yourself and your healers. The encounter can be played with both <img class='inline power'> power or <img class='inline condition'> condition builds: the first kind are especially useful for cleaving [Malice] adds, while the second is overall advantaged by the medium phase duration.
+Similarly, while any DPS can be played on the encounter, builds that can survive more damage will make it easier to stay alive, reducing the pressure on yourself and your healers. The encounter can be played with both <img class='inline power'> power or <img class='inline condition'> condition builds: the first kind are especially useful for cleaving [Malice] adds, while the second is overall advantaged by the long phase duration.
 
 ---
 
 #### Builds and PoVs
 
-This is a non-exhaustive list of playable builds with this strategy. If anything is outdated, you can find up-to-date information on <img class='inline vl-icon'> [Void Lounge](https://discord.com/invite/voidlounge).
+This is a non-exhaustive list of playable builds with this strategy. If anything is outdated, you can find up-to-date information on <img class='inline vl_icon'> [Void Lounge](https://discord.com/invite/voidlounge).
 
 |Build|Role|PoV|Last updated|
 |<img class='inline chrono'> [Chronomancer](https://gw2skills.net/editor/?PigEQiWmB7iFy0Yj4RPp2SA-DSRYNREMGF/lSLpQ1FQ6BVIRguvGCSo83S7bWQFA-e) | Heal & Portals | [PoV](https://youtu.be/8GISB1q9B1c) | December 2025 |
@@ -102,20 +102,22 @@ Since Flower does not have access to the same amount of ranged cleave that [Unit
 
 ---
 
-### Marker Packs
+### Markers
 
-Markers are extremely widespread in Temple of Febe runs, as the strategy requires precise positioning in several moments. Here you will find the default marker pack used by most commanders.
+Markers are extremely widespread in Temple of Febe runs, as the strategy requires precise positioning in several moments. Here you will find the default marker pack used by most commanders, which is referenced throughout this guide.
 
 <img class="center" width="60%" src="./flower-markers.webp" />
 
-- <img class='inline arrow'> - Stacking position at the beginning of P2.
-- <img class='inline circle'> - <img class='inline portal'> portal position for the first flower sequence in P3.
-- <img class='inline heart'> - stacking position for some P2 and P3 sequences, <img class='inline portal'> / <img class='inline sand-swell'> portal position for P4.
-- <img class='inline square'> - <img class='inline portal'> portal position for P1 [Malices].
-- <img class='inline star'> - <img class='inline sand-swell'> portal position for the 40% flower sequence.
-- <img class='inline swirl'> - safe spot for [Rage].
-- <img class='inline triangle'> - <img class='inline sand-swell'> portal position for the second flower sequence in P3.
-- <img class='inline xmarks'> - <img class='inline portal'> portal position for the second flower sequence in P3.
+| Marker | Usage |
+| --- | --- |
+| <img class='inline arrow'> | Stacking position commonly used in P2 and P3.|
+| <img class='inline circle'> | <img class='inline portal'> Portal position for the first flower sequence in P3.|
+| <img class='inline heart'> | Common stacking and <img class='inline portal'> / <img class='inline sand-swell'> portal position for all phases.|
+| <img class='inline square'> | <img class='inline portal'> Portal position for [P1 Malices](#opening).|
+| <img class='inline star'> | <img class='inline sand-swell'> Portal position for the first flower sequence in P3.|
+| <img class='inline swirl'> | Safe spot for [Rage].|
+| <img class='inline triangle'> | <img class='inline sand-swell'> Portal position for the second flower sequence in P3.|
+| <img class='inline xmarks'> | <img class='inline portal'> Portal position for the second flower sequence in P3.|
 
 #### [BlishHUD](https://blishhud.com/) Installation
 Have [Commander Markers](https://blishhud.com/modules/?module=Manlaan.CommanderMarkers) installed and paste in the following code.
@@ -138,7 +140,93 @@ Have [TaimiHUD](https://taimihud.com/) installed. You can download a marker pack
 
 ## Walkthrough
 
+This section contains a detailed step-by-step walkthrough of the encounter.
+
 ### First Phase
+
+Mechanics are relatively simple and forgiving. Use this time to do as much damage as possible.
+
+- Avoid <img class="inline empowered"> [Empowered] on the boss. Stacks commonly result from miscommunication during [Gluttony] or [Malice]. You should be ending this phase with zero <img class="inline empowered"> [Empowered] stacks.
+- Practice the timing of dodging [Despair] spreads with little or no consequences.
+- A new embodiment will perform their mechanic every 30 seconds.
+
+{: .note}
+This phase is played identically in [Unit] strat.
+
+---
+
+#### Opening
+
+<img class="seq-img" src="../timelines/images/phase1/seq1.svg">
+
+Begin the encounter by gliding down from the balcony and stacking in front of the boss. The first mechanic is [Regret], which can be solved trivially.
+
+A second after the green pops, the <img class='inline chrono'> [Chronomancer] will provide a <img class='inline cs'> <img class='inline portal'> [Continuum Split] [Portal] from the boss to <img class='inline square'>. This involves gathering three clones, then in sequence:
+
+<div class='row-container'>
+
+<div class='adapt-width-60' markdown=block>
+1. Enter <img class='inline cs'> [Continuum Split] and prepare <img class='inline portal'> [Portal] on the stack.
+2. <img class='inline blink'> [Blink] towards <img class='inline square'>, walking the rest of the way.
+3. Open the <img class='inline portal'> [Portal] on top of <img class='inline square'> and <img class='inline cs-exit'> [Continuum Shift] back to the boss.
+
+</div>
+
+<div class='adapt-width-30'>
+<img class='center' src='./phase-1/initial-cs-portal.webp'>
+</div>
+
+</div>
+
+{: .note}
+Manually ending <img class='inline cs'> [Continuum Split] prevents a bug where the <img class='inline chrono'> [Chronomancer] cannot take their own portal.
+
+Whoever is targeted by [Malice] can take this portal to place their add on <img class='inline square'>. They should only take the portal back after their [Despair] drops. Everyone else can play [Despair] by spreading out to the south of the boss and dodging it forward.
+
+[Envy] will then spawn on top of the group: sidestep it to the left, then follow the wall around to <img class='inline heart'>.
+
+---
+
+#### Second Malice
+
+<img class="seq-img" src="../timelines/images/phase1/seq2.svg">
+
+Once [Envy] disappears, the <img class='inline chrono'> [Chronomancer] will prepare their <img class='inline portal'> [Portal] on <img class='inline heart'>, <img class='inline blink'> [Blinking] out and opening it on <img class='inline square'>, then taking it back.
+
+{: .note}
+Try not to open the portal directly on top of the previous position, as it will likely be covered by a [Despair] pool. Instead, open it to the left of <img class='inline square'>. Avoid opening it to the right, as it may then be outside of the [sweet spot](./mechanics.html#extra-information-3) for [Malice] pathfinding.
+
+Whoever has the [Malice] should take the portal, only taking it back once their add drops on <img class='inline square'>.
+
+<div class='row-container'>
+
+<div class='adapt-width-50' markdown=block>
+Spread out with [Despair] to the east behind <img class='inline heart'>, splitting up as necessary to intercept any [Gluttony] incoming immediately after. Around this time, the first [Malice] of the phase should be losing their <img class='inline resistance'> [Resistance]: the <img class='inline scourge'> [Scourge] can spread north with their [Despair], using <img class='inline necro_three_dagger'> [Dark Pact] to <img class='inline immobile'> [Immobilize] the add before it can get closer. The <img class='inline chrono'> [Chronomancer] can also start hitting it with <img class='inline journey'> [Journey].
+</div>
+
+<div class='adapt-width'>
+<img class=center src='./phase-1/second-malice.webp'>
+</div>
+
+</div>
+
+The <img class='inline scourge'> [Scourge] should block all the incoming smaller [Gluttony] projectiles with <img class='inline cpc'> [Corrosive Poison Cloud].
+
+---
+
+#### Rage
+
+<img class="seq-img" src="../timelines/images/phase1/seq3.svg">
+
+High DPS groups may phase before [Rage] or while it is casting. If Cerus's <img class='inline defiance'> [Defiance Bar] appears, [Rage] will not have any effect and groups can completely ignore it to focus on the CC.
+
+If you cannot phase before [Rage], the <img class='inline scourge'> [Scourge] will have to provide a <img class='inline sand-swell'> [Sand Swell] out of its AoE. This is usually done to the north, towards any [Malice] adds that remain alive. The <img class='inline scourge'> [Scourge] and <img class='inline chrono'> [Chronomancer] should continue to <img class='inline immobile'> [Immobilize] and <img class='inline cripple'> [Cripple] any adds in the meantime.
+
+CM groups will usually phase shortly after [Rage]. If you see additional mechanics, you can play [Regret] on <img class='inline heart'>, moving to <img class='inline arrow'> once the green pops to avoid [Envy]. The final [Despair] spreads can be played to the north-east, where there should be space available.
+
+If DPS is especially low, you might have to play an additional [Envy]: sidestep it to the left similarly to the first one in the phase. You should not see any additional mechanics: if you do, its likely you have a serious DPS issue which should be fixed before progressing further.
+
+<img class=divider>
 
 ### First Split Phase
 
@@ -200,7 +288,9 @@ Have [TaimiHUD](https://taimihud.com/) installed. You can download a marker pack
 [Portal]: https://wiki.guildwars2.com/wiki/Portal_Entre
 [Blink]: https://wiki.guildwars2.com/wiki/Blink
 [Blinks]: https://wiki.guildwars2.com/wiki/Blink
+[Blinking]: https://wiki.guildwars2.com/wiki/Blink
 [Continuum Split]: https://wiki.guildwars2.com/wiki/Continuum_Split
+[Continuum Shift]: https://wiki.guildwars2.com/wiki/Continuum_Shift
 [Dark Pact]: https://wiki.guildwars2.com/wiki/Dark_Pact
 [Journey]: https://wiki.guildwars2.com/wiki/Journey
 [Mind the Gap]: https://wiki.guildwars2.com/wiki/Mind_the_Gap
@@ -212,3 +302,4 @@ Have [TaimiHUD](https://taimihud.com/) installed. You can download a marker pack
 
 <!-- Other -->
 [Relic of Sorrow]: https://wiki.guildwars2.com/wiki/Relic_of_Sorrow
+[Defiance Bar]: https://wiki.guildwars2.com/wiki/Defiance_bar
